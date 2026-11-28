@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Tanusha_tortodel — торты и десерты ручной работы</title>
+  <meta name="description" content="Авторские торты и десерты ручной работы на заказ. Tanusha_tortodel.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-logo">T</div>
+  <p>Tanusha_tortodel</p>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header-inner">
+
+    <a href="#home" class="logo">
+      <span class="logo-icon">T</span>
+      <span class="logo-text">Tanusha_tortodel</span>
+    </a>
+
+    <nav class="nav" id="mainNav">
+      <a href="#home">Главная</a>
+      <a href="#works">Мои работы</a>
+      <a href="#menu">Меню</a>
+      <a href="#about">Обо мне</a>
+      <a href="#order">Заказать</a>
+    </nav>
+
+    <button
+  class="menu-toggle"
+  id="menuToggle"
+  type="button"
+  aria-label="Открыть меню"
+  aria-expanded="false"
+  aria-controls="mainNav"
+>
+  <span class="burger-line"></span>
+  <span class="burger-line"></span>
+  <span class="burger-line"></span>
+</button>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <div class="hero-content reveal">
+
+    <span class="hero-label">HANDMADE DESSERTS</span>
+
+    <h1>
+      Сладкое искусство
+      <span>для особенных моментов</span>
+    </h1>
+
+    <p>
+      Торты и десерты ручной работы,
+      созданные с любовью к вкусу,
+      красоте и каждой детали.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#works" class="btn-primary">Мои работы</a>
+      <a href="#order" class="btn-secondary">Заказать десерт</a>
+    </div>
+
+  </div>
+
+  <div class="hero-image reveal">
+    <img src="images/hero.jpg" alt="Авторский торт">
+    <div class="hero-image-caption">
+      <span>Handmade</span>
+      <span>with love</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about-premium reveal" id="about">
+
+  <div class="about-premium-inner">
+
+    <div class="about-left">
+      <span class="about-eyebrow">НЕМНОГО ОБО МНЕ</span>
+
+      <h2>
+        С любовью
+        <span>к каждому</span>
+        <span class="about-italic">десерту.</span>
+      </h2>
+
+      <div class="about-experience">
+        <span class="about-years">10+</span>
+        <div class="about-years-text">
+          <span>ЛЕТ</span>
+          <p>в кондитерском искусстве</p>
+        </div>
+      </div>
+
+      <div class="about-line"></div>
+
+      <span class="about-bottom-label">
+        TANUSHA_TORTODEL
+      </span>
+    </div>
+
+    <div class="about-right">
+
+      <div class="about-quote-mark">“</div>
+
+      <p class="about-main-text">
+        Кондитерское искусство — это не просто работа,
+        это дело, которому я посвящаю себя уже более
+        <strong>10 лет.</strong>
+      </p>
+
+      <p class="about-description">
+        За это время я создала множество тортов и десертов
+        для самых разных событий — от уютных семейных
+        праздников до особенных торжеств.
+      </p>
+
+      <p class="about-description">
+        Мне важно, чтобы каждый десерт был не только красивым,
+        но и по-настоящему вкусным. Я уделяю внимание
+        каждой детали, сочетанию вкусов и оформлению,
+        чтобы воплотить именно вашу идею.
+      </p>
+
+      <div class="about-values">
+
+        <div class="about-value">
+          <span>01</span>
+          <p>Внимание к деталям</p>
+        </div>
+
+        <div class="about-value">
+          <span>02</span>
+          <p>Вкус и качество</p>
+        </div>
+
+        <div class="about-value">
+          <span>03</span>
+          <p>Индивидуальный подход</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MY WORKS -->
+<section class="works-section" id="works">
+
+  <div class="works-heading reveal">
+
+    <span class="section-label">MY SWEET CREATIONS</span>
+
+    <h2>Мои <span>работы</span></h2>
+
+    <p>
+      Каждый десерт создаётся вручную,
+      с любовью к вкусу, деталям и эстетике.
+    </p>
+
+  </div>
+  <div class="gallery-controls">
+  <button class="gallery-arrow" id="galleryPrev" aria-label="Назад">←</button>
+  <button class="gallery-arrow" id="galleryNext" aria-label="Вперёд">→</button>
+</div>
+  <div class="works-grid" id="worksGrid">
+  <div class="work-item" style="opacity:1; transform:none; visibility:visible;">
+  <img src="images/1.jpg" alt="Торт">
+</div>
+<div class="work-item" style="opacity:1; transform:none; visibility:visible;">
+  <img src="images/2.jpg" alt="Торт">
+</div>
+<div class="work-item" style="opacity:1; transform:none; visibility:visible;">
+  <img src="images/4.jpg" alt="Торт">
+</div>
+<div class="work-item" style="opacity:1; transform:none; visibility:visible;">
+  <img src="images/5.jpg" alt="Торт">
+</div>
+<div class="work-item">
+  <img src="images/6.jpg" alt="Торт">
+</div>
+
+</div> <!-- Закрываем works-grid -->
+
+<div class="works-note reveal">
+
+    <p>Торты — от 2 кг · 2700 ₽/кг</p>
+
+    <p>Порционные десерты — заказ от 10 шт.</p>
+
+    <p>Индивидуальный декор рассчитывается отдельно.</p>
+
+  </div>
+
+</section>
+<div class="gallery-order">
+  <a href="https://wa.me/79262468193"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="gallery-order-btn">
+    Заказать <span>↗</span>
+  </a>
+</div>
+<!-- MENU -->
+<section class="menu-section" id="menu">
+
+  <div class="menu-heading reveal">
+    <span class="section-label">MENU & PRICES</span>
+    <h2>Меню <span>десертов</span></h2>
+    <p>Выберите вкус, который станет частью вашего праздника.</p>
+  </div>
+
+  <!-- CAKES -->
+  <div class="menu-block reveal">
+
+    <div class="menu-block-heading">
+      <div>
+        <span class="menu-subtitle">01 / CAKES</span>
+        <h3>Авторские торты</h3>
+      </div>
+      <div class="menu-price">2700 ₽ <small>/ кг</small></div>
+    </div>
+
+    <p class="menu-note">
+      Стоимость 1 кг — 2700 рублей. Заказ от 2-х кг.
+    </p>
+
+    <div class="cake-menu-grid">
+
+      <article class="cake-menu-card">
+        <span class="cake-number">01</span>
+        <h4>Красный бархат</h4>
+        <p>
+          Влажные коржи с шоколадной ноткой (коржи красного цвета
+          за счёт пищевого красителя), крем на основе сливочного
+          сыра и сливок.
+        </p>
+      </article>
+
+      <article class="cake-menu-card">
+        <span class="cake-number">02</span>
+        <h4>Медовик</h4>
+        <p>
+          Коржи с добавлением мёда, крем сметанный.
+        </p>
+      </article>
+
+      <article class="cake-menu-card">
+        <span class="cake-number">03</span>
+        <h4>Молочная девочка</h4>
+        <p>
+          Коржи на основе сгущённого молока,
+          крем заварной со сливками.
+        </p>
+      </article>
+
+      <article class="cake-menu-card">
+        <span class="cake-number">04</span>
+        <h4>Шоколадный с ягодной начинкой</h4>
+        <p>
+          Шоколадные коржи, шоколадный крем, ягодная начинка
+          (чёрная смородина, малина или вишня).
+        </p>
+      </article>
+
+      <article class="cake-menu-card">
+        <span class="cake-number">05</span>
+        <h4>Сникерс</h4>
+        <p>
+          Шоколадные коржи, шоколадный крем,
+          нуга-суфле, карамель, арахис.
+        </p>
+      </article>
+
+      <article class="cake-menu-card">
+        <span class="cake-number">06</span>
+        <h4>Классический с ягодной начинкой</h4>
+        <p>
+          Ванильные бисквитные коржи, крем на основе сливочного
+          сыра и сливок и ягодное суфле
+          (чёрная смородина, вишня, малина, манго).
+        </p>
+      </article>
+
+      <article class="cake-menu-card">
+        <span class="cake-number">07</span>
+        <h4>Муссовый торт «Три шоколада»</h4>
+        <p>
+          Шоколадный бисквит, мусс из тёмного,
+          молочного и белого шоколада.
+        </p>
+      </article>
+
+    </div>
+
+    <div class="menu-disclaimer">
+      <span class="menu-disclaimer-icon">✦</span>
+      <div>
+        <strong>Декор и оформление</strong>
+        <p>
+          Декор входит в стоимость и взвешивается вместе с готовым тортом.
+          Декор оплачивается дополнительно: ягоды, сахарная печать,
+          цветы и прочее. Оплата декора обсуждается индивидуально.
+        </p>
+      </div>
+    </div>
+
+    <div class="menu-disclaimer">
+      <span class="menu-disclaimer-icon">✦</span>
+      <div>
+        <strong>Финишное покрытие</strong>
+        <p>
+          Все торты покрываются финишным кремом на основе
+          сливочного сыра, сливок и белого шоколада.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PORTION DESSERTS -->
+  <div class="menu-block portion-block reveal">
+
+    <div class="menu-block-heading">
+      <div>
+        <span class="menu-subtitle">02 / DESSERTS</span>
+        <h3>Порционные десерты</h3>
+      </div>
+    </div>
+
+    <p class="menu-note">
+      Порционные десерты — заказ от 10 шт.
+    </p>
+
+    <div class="portion-menu-list">
+
+      <div class="portion-menu-item">
+        <div>
+          <h4>Пирожное «Картошка»</h4>
+          <p>В виде картошки</p>
+        </div>
+        <span>200 ₽</span>
+      </div>
+
+      <div class="portion-menu-item">
+        <div>
+          <h4>Пирожное «Картошка»</h4>
+          <p>В виде мандаринки</p>
+        </div>
+        <span>250 ₽</span>
+      </div>
+
+      <div class="portion-menu-item">
+        <div>
+          <h4>Кейк-попсы</h4>
+          <p>1 шт.</p>
+        </div>
+        <span>170 ₽</span>
+      </div>
+
+      <div class="portion-menu-item">
+        <div>
+          <h4>Профитроль с лаймовым кремом</h4>
+        </div>
+        <span>150 ₽</span>
+      </div>
+
+    </div>
+
+    <!-- DESSERT CUPS -->
+
+    <div class="cups-heading">
+      <h3>Десерты в стакане</h3>
+      <span>400 ₽</span>
+    </div>
+
+    <div class="cups-grid">
+
+      <article class="cup-card">
+        <h4>Тирамису</h4>
+        <p>
+          Печенье савоярди собственного приготовления,
+          крем на основе маскарпоне и сливок.
+        </p>
+      </article>
+
+      <article class="cup-card">
+        <h4>Фисташка — малина</h4>
+        <p>
+          Фисташковый бисквит, фисташковый крем
+          и малиновый конфитюр.
+        </p>
+      </article>
+
+      <article class="cup-card">
+        <h4>Сникерс</h4>
+        <p>
+          Шоколадные коржи, шоколадный крем,
+          шоколадный мусс, арахис и карамель.
+        </p>
+      </article>
+
+      <article class="cup-card">
+        <h4>Наполеон</h4>
+        <p>
+          Хрустящая крошка и заварной крем.
+        </p>
+      </article>
+
+      <article class="cup-card">
+        <h4>Панна-котта</h4>
+        <p>
+          Сливочный слой и маракуйя-апельсин.
+        </p>
+      </article>
+
+      <article class="cup-card">
+        <h4>Три шоколада</h4>
+        <p>
+          Мусс из белого, молочного и тёмного шоколада.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+
+  <div class="menu-bottom reveal">
+    <p>Каждый десерт создаётся вручную с вниманием к вкусу и деталям.</p>
+  </div>
+
+</section>
+<!-- PROCESS -->
+<section class="process-section" id="process">
+
+  <div class="process-container reveal">
+
+    <div class="process-heading">
+
+      <span class="section-label">FROM IDEA TO DESSERT</span>
+
+      <h2>
+        Каждый десерт начинается
+        <span>с вашей идеи</span>
+      </h2>
+
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-card">
+        <span class="process-number">01</span>
+        <h3>Вы выбираете</h3>
+        <p>
+          Обсуждаем вкус, оформление,
+          размер и настроение вашего будущего десерта.
+        </p>
+      </div>
+
+      <div class="process-card">
+        <span class="process-number">02</span>
+        <h3>Создаём</h3>
+        <p>
+          Подбираем ингредиенты и создаём
+          десерт с вниманием к каждой детали.
+        </p>
+      </div>
+
+      <div class="process-card">
+        <span class="process-number">03</span>
+        <h3>Украшаем</h3>
+        <p>
+          Добавляем декор, превращая десерт
+          в маленькое произведение искусства.
+        </p>
+      </div>
+
+      <div class="process-card">
+        <span class="process-number">04</span>
+        <h3>Вы наслаждаетесь</h3>
+        <p>
+          Готовый десерт становится частью
+          вашего праздника и особенного момента.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ORDER -->
+<section class="order-section" id="order">
+
+  <div class="order-content reveal">
+
+    <span class="section-label">LET'S MAKE SOMETHING SWEET</span>
+
+    <h2>
+      Создадим ваш
+      <span>идеальный десерт</span>
+    </h2>
+
+    <p>
+      Расскажите о вашем празднике, идеях
+      и пожеланиях. Вместе создадим десерт,
+      который станет особенным.
+    </p>
+
+    <div class="order-info">
+
+      <p><strong>Торты:</strong> 2700 ₽ за кг, заказ от 2 кг.</p>
+
+      <p>
+        <strong>Декор:</strong> рассчитывается индивидуально.
+        Готовый торт взвешивается вместе с декором.
+      </p>
+
+      <p>
+        <strong>Порционные десерты:</strong>
+        заказ от 10 штук.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+<div style="
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 13px;
+  color: #806b60;
+">
